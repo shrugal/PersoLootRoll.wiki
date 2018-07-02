@@ -1,6 +1,7 @@
 Roadmap:
 - More translations: [CurseForge translation section](https://wow.curseforge.com/projects/persolootroll/localization)!
 - Better trade tracking
+- Disenchant support
 - Integrations with Pawn and DKP systems like EQDKP and EPGP
 - Maybe profile presets (e.g. Never send messages, never advertise, guild masterloot only, ...)
 - Maybe multiple different ask-for-loot messages, to make it less annoying
