@@ -10,4 +10,3 @@ Roadmap
 - Create a separate addon that declines all loot requests and signals to PLR that the loot is not for trade
 
 Minor changes
-- Don't accept bids via whisper from addon users
