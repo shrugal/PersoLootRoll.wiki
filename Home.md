@@ -2,6 +2,7 @@ Roadmap
 - More translations: [CurseForge translation section](https://wow.curseforge.com/projects/persolootroll/localization)!
 - Better trade tracking
 - Disenchant support
+- Test move with dummy-data for the GUI
 - Integrations with Pawn and DKP systems like EQDKP and EPGP
 - Option to store masterloot settings in guild info
 - Store recent conversations with owner/winner of an item and make them available in the GUI somewhere
